@@ -1,5 +1,12 @@
 # TechStore — landing page
 
+![HTML5](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-7C3AED?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7C3AED?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-7C3AED?style=for-the-badge&logo=javascript&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-7C3AED?style=for-the-badge&logo=jquery&logoColor=white)
+
+[![Abrir demonstração](https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://landingpage-neon-ten.vercel.app)
+
+*Endereço cadastrado no repositório; disponibilidade não verificada.*
+
+
 Landing page de uma loja de computadores e notebooks, desenvolvida para praticar front-end responsivo, componentes de interface e interações com JavaScript.
 
 ## Recursos
