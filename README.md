@@ -29,3 +29,6 @@ Clone o repositório e abra `index.html` com um navegador (ou use Live Server no
 - `js/`: scripts adicionais.
 
 Projeto de estudo. A interface representa uma loja; não se trata de um e-commerce com pagamento integrado.
+
+## Revisão local — 22/12/2026
+Dez referências de fotos ausentes substituídas por imagens ilustrativas da própria vitrine, identificadas como tais. Abas e recursos locais retestados em Chromium.
